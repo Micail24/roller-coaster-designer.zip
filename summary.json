@@ -1,0 +1,3914 @@
+{
+ "requirements": {
+  "max_vertical_g": 5.0,
+  "min_vertical_g": -1.0,
+  "max_lateral_g": 0.5,
+  "loop_min_g": 0.5,
+  "min_speed": 3.0
+ },
+ "astm_style_limits": {
+  "max_vertical_g": 6.0,
+  "min_vertical_g": -2.0,
+  "max_lateral_g": 1.5
+ },
+ "calibration": {
+  "fitted_mu": 0.0196,
+  "coasters": [
+   {
+    "name": "Magnum XL-200",
+    "drop_ft": 194.7,
+    "published_mph": 72,
+    "predicted_mph": 73.5,
+    "no_friction_mph": 75.7,
+    "error_pct": 2.1
+   },
+   {
+    "name": "Apollo's Chariot",
+    "drop_ft": 210.0,
+    "published_mph": 73,
+    "predicted_mph": 76.3,
+    "no_friction_mph": 78.5,
+    "error_pct": 4.5
+   },
+   {
+    "name": "Nitro",
+    "drop_ft": 215.0,
+    "published_mph": 80,
+    "predicted_mph": 77.2,
+    "no_friction_mph": 79.4,
+    "error_pct": -3.5
+   },
+   {
+    "name": "Diamondback",
+    "drop_ft": 215.0,
+    "published_mph": 80,
+    "predicted_mph": 77.1,
+    "no_friction_mph": 79.5,
+    "error_pct": -3.6
+   },
+   {
+    "name": "Behemoth",
+    "drop_ft": 226.0,
+    "published_mph": 77,
+    "predicted_mph": 79.0,
+    "no_friction_mph": 81.4,
+    "error_pct": 2.6
+   },
+   {
+    "name": "Millennium Force",
+    "drop_ft": 300.0,
+    "published_mph": 93,
+    "predicted_mph": 91.8,
+    "no_friction_mph": 94.6,
+    "error_pct": -1.3
+   },
+   {
+    "name": "Fury 325",
+    "drop_ft": 320.0,
+    "published_mph": 95,
+    "predicted_mph": 93.8,
+    "no_friction_mph": 96.6,
+    "error_pct": -1.3
+   }
+  ],
+  "rms_error_pct": 2.93
+ },
+ "designs_tried": 187,
+ "designs_passing": 17,
+ "chosen": {
+  "lift_m": 47.0,
+  "loop_shape": 0.0,
+  "completed": true,
+  "max_vertical_g": 4.578,
+  "min_vertical_g": -0.713,
+  "max_lateral_g": 0.117,
+  "loop_min_g": 0.931,
+  "min_speed": 13.428,
+  "top_speed": 28.982,
+  "margins_g": {
+   "peak": 0.422,
+   "airtime": 0.287,
+   "lateral": 0.383,
+   "loop_top": 0.431
+  },
+  "worst_margin_g": 0.287,
+  "passes": true,
+  "passes_hard_limits": true
+ },
+ "chosen_by_seat": {
+  "back": {
+   "max_vertical_g": 4.15,
+   "min_vertical_g": -0.69
+  },
+  "middle": {
+   "max_vertical_g": 4.05,
+   "min_vertical_g": -0.55
+  },
+  "front": {
+   "max_vertical_g": 4.58,
+   "min_vertical_g": -0.71
+  }
+ },
+ "chosen_ride": {
+  "track_length_m": 857.3,
+  "ride_time_s": 80.7,
+  "top_speed_kmh": 104.3,
+  "turn_bank_max_deg": 56.2,
+  "turn_lateral_g_if_flat": 1.49,
+  "energy_after_lift_to_wheels_pct": 47.6,
+  "energy_after_lift_to_air_pct": 9.8,
+  "energy_after_lift_to_brakes_pct": 40.6
+ },
+ "circle_loop_lowest_working_lift": {
+  "lift_m": 50.0,
+  "loop_shape": 1.0,
+  "completed": true,
+  "max_vertical_g": 6.984,
+  "min_vertical_g": -0.731,
+  "max_lateral_g": 0.197,
+  "loop_min_g": 0.586,
+  "min_speed": 15.186,
+  "top_speed": 29.923,
+  "margins_g": {
+   "peak": -1.984,
+   "airtime": 0.269,
+   "lateral": 0.303,
+   "loop_top": 0.086
+  },
+  "worst_margin_g": -1.984,
+  "passes": false,
+  "passes_hard_limits": false
+ },
+ "robustness": {
+  "friction_-25pct": {
+   "lift_m": 47.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.699,
+   "min_vertical_g": -0.809,
+   "max_lateral_g": 0.119,
+   "loop_min_g": 1.1,
+   "min_speed": 14.52,
+   "top_speed": 29.186,
+   "worst_margin_g": 0.191,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  "friction_+25pct": {
+   "lift_m": 47.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.462,
+   "min_vertical_g": -0.531,
+   "max_lateral_g": 0.115,
+   "loop_min_g": 0.668,
+   "min_speed": 11.701,
+   "top_speed": 28.781,
+   "worst_margin_g": 0.168,
+   "passes": true,
+   "passes_hard_limits": true
+  }
+ },
+ "sweep": [
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 3.878,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.099,
+   "loop_min_g": -0.228,
+   "min_speed": 8.498,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": 1.122,
+    "airtime": 0.464,
+    "lateral": 0.401,
+    "loop_top": -0.728
+   },
+   "worst_margin_g": -0.728,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 3.98,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.102,
+   "loop_min_g": -0.049,
+   "min_speed": 9.438,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": 1.02,
+    "airtime": 0.464,
+    "lateral": 0.398,
+    "loop_top": -0.549
+   },
+   "worst_margin_g": -0.549,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.073,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.105,
+   "loop_min_g": 0.11,
+   "min_speed": 10.208,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": 0.927,
+    "airtime": 0.464,
+    "lateral": 0.395,
+    "loop_top": -0.39
+   },
+   "worst_margin_g": -0.39,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.176,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.107,
+   "loop_min_g": 0.284,
+   "min_speed": 10.985,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": 0.824,
+    "airtime": 0.464,
+    "lateral": 0.393,
+    "loop_top": -0.216
+   },
+   "worst_margin_g": -0.216,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.271,
+   "min_vertical_g": -0.562,
+   "max_lateral_g": 0.11,
+   "loop_min_g": 0.44,
+   "min_speed": 11.651,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": 0.729,
+    "airtime": 0.438,
+    "lateral": 0.39,
+    "loop_top": -0.06
+   },
+   "worst_margin_g": -0.06,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.376,
+   "min_vertical_g": -0.614,
+   "max_lateral_g": 0.112,
+   "loop_min_g": 0.608,
+   "min_speed": 12.337,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": 0.624,
+    "airtime": 0.386,
+    "lateral": 0.388,
+    "loop_top": 0.108
+   },
+   "worst_margin_g": 0.108,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.481,
+   "min_vertical_g": -0.67,
+   "max_lateral_g": 0.115,
+   "loop_min_g": 0.777,
+   "min_speed": 12.949,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": 0.519,
+    "airtime": 0.33,
+    "lateral": 0.385,
+    "loop_top": 0.277
+   },
+   "worst_margin_g": 0.277,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.578,
+   "min_vertical_g": -0.713,
+   "max_lateral_g": 0.117,
+   "loop_min_g": 0.931,
+   "min_speed": 13.428,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": 0.422,
+    "airtime": 0.287,
+    "lateral": 0.383,
+    "loop_top": 0.431
+   },
+   "worst_margin_g": 0.287,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.684,
+   "min_vertical_g": -0.719,
+   "max_lateral_g": 0.12,
+   "loop_min_g": 1.095,
+   "min_speed": 13.929,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": 0.316,
+    "airtime": 0.281,
+    "lateral": 0.38,
+    "loop_top": 0.595
+   },
+   "worst_margin_g": 0.281,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.783,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.122,
+   "loop_min_g": 1.098,
+   "min_speed": 14.369,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": 0.217,
+    "airtime": 0.273,
+    "lateral": 0.378,
+    "loop_top": 0.598
+   },
+   "worst_margin_g": 0.217,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.89,
+   "min_vertical_g": -0.729,
+   "max_lateral_g": 0.125,
+   "loop_min_g": 1.104,
+   "min_speed": 14.828,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": 0.11,
+    "airtime": 0.271,
+    "lateral": 0.375,
+    "loop_top": 0.604
+   },
+   "worst_margin_g": 0.11,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 4.99,
+   "min_vertical_g": -0.732,
+   "max_lateral_g": 0.127,
+   "loop_min_g": 1.103,
+   "min_speed": 15.22,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": 0.01,
+    "airtime": 0.268,
+    "lateral": 0.373,
+    "loop_top": 0.603
+   },
+   "worst_margin_g": 0.01,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 5.099,
+   "min_vertical_g": -0.775,
+   "max_lateral_g": 0.13,
+   "loop_min_g": 1.118,
+   "min_speed": 15.234,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -0.099,
+    "airtime": 0.225,
+    "lateral": 0.37,
+    "loop_top": 0.618
+   },
+   "worst_margin_g": -0.099,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 5.2,
+   "min_vertical_g": -0.838,
+   "max_lateral_g": 0.132,
+   "loop_min_g": 1.115,
+   "min_speed": 15.218,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -0.2,
+    "airtime": 0.162,
+    "lateral": 0.368,
+    "loop_top": 0.615
+   },
+   "worst_margin_g": -0.2,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 5.31,
+   "min_vertical_g": -0.889,
+   "max_lateral_g": 0.135,
+   "loop_min_g": 1.114,
+   "min_speed": 15.232,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -0.31,
+    "airtime": 0.111,
+    "lateral": 0.365,
+    "loop_top": 0.614
+   },
+   "worst_margin_g": -0.31,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 5.412,
+   "min_vertical_g": -0.946,
+   "max_lateral_g": 0.138,
+   "loop_min_g": 1.114,
+   "min_speed": 15.251,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -0.412,
+    "airtime": 0.054,
+    "lateral": 0.362,
+    "loop_top": 0.614
+   },
+   "worst_margin_g": -0.412,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.0,
+   "completed": true,
+   "max_vertical_g": 5.524,
+   "min_vertical_g": -0.997,
+   "max_lateral_g": 0.14,
+   "loop_min_g": 1.12,
+   "min_speed": 15.268,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -0.524,
+    "airtime": 0.003,
+    "lateral": 0.36,
+    "loop_top": 0.62
+   },
+   "worst_margin_g": -0.524,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 3.889,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.099,
+   "loop_min_g": -0.296,
+   "min_speed": 8.458,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": 1.111,
+    "airtime": 0.464,
+    "lateral": 0.401,
+    "loop_top": -0.796
+   },
+   "worst_margin_g": -0.796,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 3.99,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.102,
+   "loop_min_g": -0.13,
+   "min_speed": 9.406,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": 1.01,
+    "airtime": 0.464,
+    "lateral": 0.398,
+    "loop_top": -0.63
+   },
+   "worst_margin_g": -0.63,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.084,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.104,
+   "loop_min_g": 0.019,
+   "min_speed": 10.184,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": 0.916,
+    "airtime": 0.464,
+    "lateral": 0.396,
+    "loop_top": -0.481
+   },
+   "worst_margin_g": -0.481,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.188,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.107,
+   "loop_min_g": 0.18,
+   "min_speed": 10.962,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": 0.812,
+    "airtime": 0.464,
+    "lateral": 0.393,
+    "loop_top": -0.32
+   },
+   "worst_margin_g": -0.32,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.283,
+   "min_vertical_g": -0.563,
+   "max_lateral_g": 0.109,
+   "loop_min_g": 0.328,
+   "min_speed": 11.63,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": 0.717,
+    "airtime": 0.437,
+    "lateral": 0.391,
+    "loop_top": -0.172
+   },
+   "worst_margin_g": -0.172,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.388,
+   "min_vertical_g": -0.614,
+   "max_lateral_g": 0.112,
+   "loop_min_g": 0.489,
+   "min_speed": 12.316,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": 0.612,
+    "airtime": 0.386,
+    "lateral": 0.388,
+    "loop_top": -0.011
+   },
+   "worst_margin_g": -0.011,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.493,
+   "min_vertical_g": -0.671,
+   "max_lateral_g": 0.114,
+   "loop_min_g": 0.649,
+   "min_speed": 12.954,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": 0.507,
+    "airtime": 0.329,
+    "lateral": 0.386,
+    "loop_top": 0.149
+   },
+   "worst_margin_g": 0.149,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.591,
+   "min_vertical_g": -0.713,
+   "max_lateral_g": 0.117,
+   "loop_min_g": 0.797,
+   "min_speed": 13.433,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": 0.409,
+    "airtime": 0.287,
+    "lateral": 0.383,
+    "loop_top": 0.297
+   },
+   "worst_margin_g": 0.287,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.697,
+   "min_vertical_g": -0.72,
+   "max_lateral_g": 0.119,
+   "loop_min_g": 0.957,
+   "min_speed": 13.933,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": 0.303,
+    "airtime": 0.28,
+    "lateral": 0.381,
+    "loop_top": 0.457
+   },
+   "worst_margin_g": 0.28,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.796,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.122,
+   "loop_min_g": 1.1,
+   "min_speed": 14.373,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": 0.204,
+    "airtime": 0.273,
+    "lateral": 0.378,
+    "loop_top": 0.6
+   },
+   "worst_margin_g": 0.204,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 4.904,
+   "min_vertical_g": -0.729,
+   "max_lateral_g": 0.124,
+   "loop_min_g": 1.1,
+   "min_speed": 14.832,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": 0.096,
+    "airtime": 0.271,
+    "lateral": 0.376,
+    "loop_top": 0.6
+   },
+   "worst_margin_g": 0.096,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 5.004,
+   "min_vertical_g": -0.732,
+   "max_lateral_g": 0.127,
+   "loop_min_g": 1.106,
+   "min_speed": 15.22,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -0.004,
+    "airtime": 0.268,
+    "lateral": 0.373,
+    "loop_top": 0.606
+   },
+   "worst_margin_g": -0.004,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 5.114,
+   "min_vertical_g": -0.776,
+   "max_lateral_g": 0.129,
+   "loop_min_g": 1.12,
+   "min_speed": 15.233,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -0.114,
+    "airtime": 0.224,
+    "lateral": 0.371,
+    "loop_top": 0.62
+   },
+   "worst_margin_g": -0.114,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 5.215,
+   "min_vertical_g": -0.838,
+   "max_lateral_g": 0.132,
+   "loop_min_g": 1.115,
+   "min_speed": 15.219,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -0.215,
+    "airtime": 0.162,
+    "lateral": 0.368,
+    "loop_top": 0.615
+   },
+   "worst_margin_g": -0.215,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 5.326,
+   "min_vertical_g": -0.889,
+   "max_lateral_g": 0.134,
+   "loop_min_g": 1.113,
+   "min_speed": 15.233,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -0.326,
+    "airtime": 0.111,
+    "lateral": 0.366,
+    "loop_top": 0.613
+   },
+   "worst_margin_g": -0.326,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 5.428,
+   "min_vertical_g": -0.946,
+   "max_lateral_g": 0.137,
+   "loop_min_g": 1.114,
+   "min_speed": 15.252,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -0.428,
+    "airtime": 0.054,
+    "lateral": 0.363,
+    "loop_top": 0.614
+   },
+   "worst_margin_g": -0.428,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.1,
+   "completed": true,
+   "max_vertical_g": 5.54,
+   "min_vertical_g": -0.997,
+   "max_lateral_g": 0.139,
+   "loop_min_g": 1.119,
+   "min_speed": 15.27,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -0.54,
+    "airtime": 0.003,
+    "lateral": 0.361,
+    "loop_top": 0.619
+   },
+   "worst_margin_g": -0.54,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 3.938,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.098,
+   "loop_min_g": -0.369,
+   "min_speed": 8.379,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": 1.062,
+    "airtime": 0.464,
+    "lateral": 0.402,
+    "loop_top": -0.869
+   },
+   "worst_margin_g": -0.869,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.042,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.101,
+   "loop_min_g": -0.217,
+   "min_speed": 9.34,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": 0.958,
+    "airtime": 0.464,
+    "lateral": 0.399,
+    "loop_top": -0.717
+   },
+   "worst_margin_g": -0.717,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.137,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.103,
+   "loop_min_g": -0.079,
+   "min_speed": 10.133,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": 0.863,
+    "airtime": 0.464,
+    "lateral": 0.397,
+    "loop_top": -0.579
+   },
+   "worst_margin_g": -0.579,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.242,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.106,
+   "loop_min_g": 0.069,
+   "min_speed": 10.918,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": 0.758,
+    "airtime": 0.464,
+    "lateral": 0.394,
+    "loop_top": -0.431
+   },
+   "worst_margin_g": -0.431,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.34,
+   "min_vertical_g": -0.564,
+   "max_lateral_g": 0.108,
+   "loop_min_g": 0.204,
+   "min_speed": 11.588,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": 0.66,
+    "airtime": 0.436,
+    "lateral": 0.392,
+    "loop_top": -0.296
+   },
+   "worst_margin_g": -0.296,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.446,
+   "min_vertical_g": -0.615,
+   "max_lateral_g": 0.111,
+   "loop_min_g": 0.351,
+   "min_speed": 12.277,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": 0.554,
+    "airtime": 0.385,
+    "lateral": 0.389,
+    "loop_top": -0.149
+   },
+   "worst_margin_g": -0.149,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.553,
+   "min_vertical_g": -0.672,
+   "max_lateral_g": 0.113,
+   "loop_min_g": 0.497,
+   "min_speed": 12.929,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": 0.447,
+    "airtime": 0.328,
+    "lateral": 0.387,
+    "loop_top": -0.003
+   },
+   "worst_margin_g": -0.003,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.652,
+   "min_vertical_g": -0.713,
+   "max_lateral_g": 0.116,
+   "loop_min_g": 0.632,
+   "min_speed": 13.443,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": 0.348,
+    "airtime": 0.287,
+    "lateral": 0.384,
+    "loop_top": 0.132
+   },
+   "worst_margin_g": 0.132,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.761,
+   "min_vertical_g": -0.719,
+   "max_lateral_g": 0.118,
+   "loop_min_g": 0.779,
+   "min_speed": 13.943,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": 0.239,
+    "airtime": 0.281,
+    "lateral": 0.382,
+    "loop_top": 0.279
+   },
+   "worst_margin_g": 0.239,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.862,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.121,
+   "loop_min_g": 0.913,
+   "min_speed": 14.383,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": 0.138,
+    "airtime": 0.273,
+    "lateral": 0.379,
+    "loop_top": 0.413
+   },
+   "worst_margin_g": 0.138,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 4.972,
+   "min_vertical_g": -0.73,
+   "max_lateral_g": 0.123,
+   "loop_min_g": 1.06,
+   "min_speed": 14.841,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": 0.028,
+    "airtime": 0.27,
+    "lateral": 0.377,
+    "loop_top": 0.56
+   },
+   "worst_margin_g": 0.028,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 5.073,
+   "min_vertical_g": -0.732,
+   "max_lateral_g": 0.126,
+   "loop_min_g": 1.106,
+   "min_speed": 15.22,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -0.073,
+    "airtime": 0.268,
+    "lateral": 0.374,
+    "loop_top": 0.606
+   },
+   "worst_margin_g": -0.073,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 5.185,
+   "min_vertical_g": -0.777,
+   "max_lateral_g": 0.128,
+   "loop_min_g": 1.114,
+   "min_speed": 15.234,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -0.185,
+    "airtime": 0.223,
+    "lateral": 0.372,
+    "loop_top": 0.614
+   },
+   "worst_margin_g": -0.185,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 5.288,
+   "min_vertical_g": -0.839,
+   "max_lateral_g": 0.131,
+   "loop_min_g": 1.113,
+   "min_speed": 15.218,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -0.288,
+    "airtime": 0.161,
+    "lateral": 0.369,
+    "loop_top": 0.613
+   },
+   "worst_margin_g": -0.288,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 5.4,
+   "min_vertical_g": -0.89,
+   "max_lateral_g": 0.133,
+   "loop_min_g": 1.116,
+   "min_speed": 15.233,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -0.4,
+    "airtime": 0.11,
+    "lateral": 0.367,
+    "loop_top": 0.616
+   },
+   "worst_margin_g": -0.4,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 5.504,
+   "min_vertical_g": -0.947,
+   "max_lateral_g": 0.136,
+   "loop_min_g": 1.121,
+   "min_speed": 15.253,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -0.504,
+    "airtime": 0.053,
+    "lateral": 0.364,
+    "loop_top": 0.621
+   },
+   "worst_margin_g": -0.504,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.2,
+   "completed": true,
+   "max_vertical_g": 5.619,
+   "min_vertical_g": -0.998,
+   "max_lateral_g": 0.138,
+   "loop_min_g": 1.123,
+   "min_speed": 15.271,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -0.619,
+    "airtime": 0.002,
+    "lateral": 0.362,
+    "loop_top": 0.623
+   },
+   "worst_margin_g": -0.619,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.055,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.098,
+   "loop_min_g": -0.435,
+   "min_speed": 8.253,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": 0.945,
+    "airtime": 0.464,
+    "lateral": 0.402,
+    "loop_top": -0.935
+   },
+   "worst_margin_g": -0.935,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.163,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.101,
+   "loop_min_g": -0.294,
+   "min_speed": 9.231,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": 0.837,
+    "airtime": 0.464,
+    "lateral": 0.399,
+    "loop_top": -0.794
+   },
+   "worst_margin_g": -0.794,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.262,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.104,
+   "loop_min_g": -0.165,
+   "min_speed": 10.038,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": 0.738,
+    "airtime": 0.464,
+    "lateral": 0.396,
+    "loop_top": -0.665
+   },
+   "worst_margin_g": -0.665,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.372,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.106,
+   "loop_min_g": -0.027,
+   "min_speed": 10.84,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": 0.628,
+    "airtime": 0.464,
+    "lateral": 0.394,
+    "loop_top": -0.527
+   },
+   "worst_margin_g": -0.527,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.472,
+   "min_vertical_g": -0.566,
+   "max_lateral_g": 0.108,
+   "loop_min_g": 0.098,
+   "min_speed": 11.515,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": 0.528,
+    "airtime": 0.434,
+    "lateral": 0.392,
+    "loop_top": -0.402
+   },
+   "worst_margin_g": -0.402,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.583,
+   "min_vertical_g": -0.617,
+   "max_lateral_g": 0.111,
+   "loop_min_g": 0.234,
+   "min_speed": 12.208,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": 0.417,
+    "airtime": 0.383,
+    "lateral": 0.389,
+    "loop_top": -0.266
+   },
+   "worst_margin_g": -0.266,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.695,
+   "min_vertical_g": -0.674,
+   "max_lateral_g": 0.114,
+   "loop_min_g": 0.369,
+   "min_speed": 12.864,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": 0.305,
+    "airtime": 0.326,
+    "lateral": 0.386,
+    "loop_top": -0.131
+   },
+   "worst_margin_g": -0.131,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.798,
+   "min_vertical_g": -0.714,
+   "max_lateral_g": 0.116,
+   "loop_min_g": 0.494,
+   "min_speed": 13.437,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": 0.202,
+    "airtime": 0.286,
+    "lateral": 0.384,
+    "loop_top": -0.006
+   },
+   "worst_margin_g": -0.006,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 4.911,
+   "min_vertical_g": -0.72,
+   "max_lateral_g": 0.119,
+   "loop_min_g": 0.629,
+   "min_speed": 13.96,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": 0.089,
+    "airtime": 0.28,
+    "lateral": 0.381,
+    "loop_top": 0.129
+   },
+   "worst_margin_g": 0.089,
+   "passes": true,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.015,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.121,
+   "loop_min_g": 0.753,
+   "min_speed": 14.399,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -0.015,
+    "airtime": 0.273,
+    "lateral": 0.379,
+    "loop_top": 0.253
+   },
+   "worst_margin_g": -0.015,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.13,
+   "min_vertical_g": -0.73,
+   "max_lateral_g": 0.124,
+   "loop_min_g": 0.889,
+   "min_speed": 14.857,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -0.13,
+    "airtime": 0.27,
+    "lateral": 0.376,
+    "loop_top": 0.389
+   },
+   "worst_margin_g": -0.13,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.236,
+   "min_vertical_g": -0.732,
+   "max_lateral_g": 0.126,
+   "loop_min_g": 1.013,
+   "min_speed": 15.221,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -0.236,
+    "airtime": 0.268,
+    "lateral": 0.374,
+    "loop_top": 0.513
+   },
+   "worst_margin_g": -0.236,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.352,
+   "min_vertical_g": -0.779,
+   "max_lateral_g": 0.129,
+   "loop_min_g": 1.126,
+   "min_speed": 15.234,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -0.352,
+    "airtime": 0.221,
+    "lateral": 0.371,
+    "loop_top": 0.626
+   },
+   "worst_margin_g": -0.352,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.458,
+   "min_vertical_g": -0.841,
+   "max_lateral_g": 0.131,
+   "loop_min_g": 1.117,
+   "min_speed": 15.219,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -0.458,
+    "airtime": 0.159,
+    "lateral": 0.369,
+    "loop_top": 0.617
+   },
+   "worst_margin_g": -0.458,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.576,
+   "min_vertical_g": -0.892,
+   "max_lateral_g": 0.134,
+   "loop_min_g": 1.122,
+   "min_speed": 15.235,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -0.576,
+    "airtime": 0.108,
+    "lateral": 0.366,
+    "loop_top": 0.622
+   },
+   "worst_margin_g": -0.576,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.684,
+   "min_vertical_g": -0.949,
+   "max_lateral_g": 0.136,
+   "loop_min_g": 1.125,
+   "min_speed": 15.251,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -0.684,
+    "airtime": 0.051,
+    "lateral": 0.364,
+    "loop_top": 0.625
+   },
+   "worst_margin_g": -0.684,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.3,
+   "completed": true,
+   "max_vertical_g": 5.803,
+   "min_vertical_g": -1.0,
+   "max_lateral_g": 0.139,
+   "loop_min_g": 1.127,
+   "min_speed": 15.27,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -0.803,
+    "airtime": -0.0,
+    "lateral": 0.361,
+    "loop_top": 0.627
+   },
+   "worst_margin_g": -0.803,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.288,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.101,
+   "loop_min_g": -0.473,
+   "min_speed": 8.226,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": 0.712,
+    "airtime": 0.464,
+    "lateral": 0.399,
+    "loop_top": -0.973
+   },
+   "worst_margin_g": -0.973,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.404,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.103,
+   "loop_min_g": -0.34,
+   "min_speed": 9.21,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": 0.596,
+    "airtime": 0.464,
+    "lateral": 0.397,
+    "loop_top": -0.84
+   },
+   "worst_margin_g": -0.84,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.511,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.106,
+   "loop_min_g": -0.219,
+   "min_speed": 10.021,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": 0.489,
+    "airtime": 0.464,
+    "lateral": 0.394,
+    "loop_top": -0.719
+   },
+   "worst_margin_g": -0.719,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.629,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.109,
+   "loop_min_g": -0.088,
+   "min_speed": 10.83,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": 0.371,
+    "airtime": 0.464,
+    "lateral": 0.391,
+    "loop_top": -0.588
+   },
+   "worst_margin_g": -0.588,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.738,
+   "min_vertical_g": -0.568,
+   "max_lateral_g": 0.111,
+   "loop_min_g": 0.03,
+   "min_speed": 11.51,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": 0.262,
+    "airtime": 0.432,
+    "lateral": 0.389,
+    "loop_top": -0.47
+   },
+   "worst_margin_g": -0.47,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.857,
+   "min_vertical_g": -0.62,
+   "max_lateral_g": 0.114,
+   "loop_min_g": 0.158,
+   "min_speed": 12.203,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": 0.143,
+    "airtime": 0.38,
+    "lateral": 0.386,
+    "loop_top": -0.342
+   },
+   "worst_margin_g": -0.342,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 4.977,
+   "min_vertical_g": -0.676,
+   "max_lateral_g": 0.116,
+   "loop_min_g": 0.285,
+   "min_speed": 12.859,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": 0.023,
+    "airtime": 0.324,
+    "lateral": 0.384,
+    "loop_top": -0.215
+   },
+   "worst_margin_g": -0.215,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.088,
+   "min_vertical_g": -0.714,
+   "max_lateral_g": 0.119,
+   "loop_min_g": 0.402,
+   "min_speed": 13.433,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -0.088,
+    "airtime": 0.286,
+    "lateral": 0.381,
+    "loop_top": -0.098
+   },
+   "worst_margin_g": -0.098,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.21,
+   "min_vertical_g": -0.72,
+   "max_lateral_g": 0.121,
+   "loop_min_g": 0.529,
+   "min_speed": 13.981,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -0.21,
+    "airtime": 0.28,
+    "lateral": 0.379,
+    "loop_top": 0.029
+   },
+   "worst_margin_g": -0.21,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.322,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.124,
+   "loop_min_g": 0.646,
+   "min_speed": 14.42,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -0.322,
+    "airtime": 0.273,
+    "lateral": 0.376,
+    "loop_top": 0.146
+   },
+   "worst_margin_g": -0.322,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.445,
+   "min_vertical_g": -0.73,
+   "max_lateral_g": 0.127,
+   "loop_min_g": 0.773,
+   "min_speed": 14.877,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -0.445,
+    "airtime": 0.27,
+    "lateral": 0.373,
+    "loop_top": 0.273
+   },
+   "worst_margin_g": -0.445,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.559,
+   "min_vertical_g": -0.732,
+   "max_lateral_g": 0.129,
+   "loop_min_g": 0.89,
+   "min_speed": 15.222,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -0.559,
+    "airtime": 0.268,
+    "lateral": 0.371,
+    "loop_top": 0.39
+   },
+   "worst_margin_g": -0.559,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.684,
+   "min_vertical_g": -0.782,
+   "max_lateral_g": 0.132,
+   "loop_min_g": 1.017,
+   "min_speed": 15.235,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -0.684,
+    "airtime": 0.218,
+    "lateral": 0.368,
+    "loop_top": 0.517
+   },
+   "worst_margin_g": -0.684,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.799,
+   "min_vertical_g": -0.844,
+   "max_lateral_g": 0.134,
+   "loop_min_g": 1.133,
+   "min_speed": 15.22,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -0.799,
+    "airtime": 0.156,
+    "lateral": 0.366,
+    "loop_top": 0.633
+   },
+   "worst_margin_g": -0.799,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 5.925,
+   "min_vertical_g": -0.895,
+   "max_lateral_g": 0.137,
+   "loop_min_g": 1.137,
+   "min_speed": 15.236,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -0.925,
+    "airtime": 0.105,
+    "lateral": 0.363,
+    "loop_top": 0.637
+   },
+   "worst_margin_g": -0.925,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 6.042,
+   "min_vertical_g": -0.952,
+   "max_lateral_g": 0.139,
+   "loop_min_g": 1.14,
+   "min_speed": 15.253,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -1.042,
+    "airtime": 0.048,
+    "lateral": 0.361,
+    "loop_top": 0.64
+   },
+   "worst_margin_g": -1.042,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.4,
+   "completed": true,
+   "max_vertical_g": 6.17,
+   "min_vertical_g": -1.003,
+   "max_lateral_g": 0.142,
+   "loop_min_g": 1.142,
+   "min_speed": 15.272,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -1.17,
+    "airtime": -0.003,
+    "lateral": 0.358,
+    "loop_top": 0.642
+   },
+   "worst_margin_g": -1.17,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 4.663,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.105,
+   "loop_min_g": -0.501,
+   "min_speed": 8.202,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": 0.337,
+    "airtime": 0.464,
+    "lateral": 0.395,
+    "loop_top": -1.001
+   },
+   "worst_margin_g": -1.001,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 4.788,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.108,
+   "loop_min_g": -0.374,
+   "min_speed": 9.19,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": 0.212,
+    "airtime": 0.464,
+    "lateral": 0.392,
+    "loop_top": -0.874
+   },
+   "worst_margin_g": -0.874,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 4.903,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.11,
+   "loop_min_g": -0.258,
+   "min_speed": 10.006,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": 0.097,
+    "airtime": 0.464,
+    "lateral": 0.39,
+    "loop_top": -0.758
+   },
+   "worst_margin_g": -0.758,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.029,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.113,
+   "loop_min_g": -0.133,
+   "min_speed": 10.819,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": -0.029,
+    "airtime": 0.464,
+    "lateral": 0.387,
+    "loop_top": -0.633
+   },
+   "worst_margin_g": -0.633,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.144,
+   "min_vertical_g": -0.572,
+   "max_lateral_g": 0.116,
+   "loop_min_g": -0.02,
+   "min_speed": 11.504,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": -0.144,
+    "airtime": 0.428,
+    "lateral": 0.384,
+    "loop_top": -0.52
+   },
+   "worst_margin_g": -0.52,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.27,
+   "min_vertical_g": -0.624,
+   "max_lateral_g": 0.118,
+   "loop_min_g": 0.102,
+   "min_speed": 12.199,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": -0.27,
+    "airtime": 0.376,
+    "lateral": 0.382,
+    "loop_top": -0.398
+   },
+   "worst_margin_g": -0.398,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.395,
+   "min_vertical_g": -0.68,
+   "max_lateral_g": 0.121,
+   "loop_min_g": 0.223,
+   "min_speed": 12.856,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": -0.395,
+    "airtime": 0.32,
+    "lateral": 0.379,
+    "loop_top": -0.277
+   },
+   "worst_margin_g": -0.395,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.511,
+   "min_vertical_g": -0.715,
+   "max_lateral_g": 0.124,
+   "loop_min_g": 0.334,
+   "min_speed": 13.429,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -0.511,
+    "airtime": 0.285,
+    "lateral": 0.376,
+    "loop_top": -0.166
+   },
+   "worst_margin_g": -0.511,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.637,
+   "min_vertical_g": -0.72,
+   "max_lateral_g": 0.126,
+   "loop_min_g": 0.456,
+   "min_speed": 14.015,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -0.637,
+    "airtime": 0.28,
+    "lateral": 0.374,
+    "loop_top": -0.044
+   },
+   "worst_margin_g": -0.637,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.752,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.129,
+   "loop_min_g": 0.567,
+   "min_speed": 14.452,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -0.752,
+    "airtime": 0.273,
+    "lateral": 0.371,
+    "loop_top": 0.067
+   },
+   "worst_margin_g": -0.752,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.878,
+   "min_vertical_g": -0.73,
+   "max_lateral_g": 0.132,
+   "loop_min_g": 0.688,
+   "min_speed": 14.908,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -0.878,
+    "airtime": 0.27,
+    "lateral": 0.368,
+    "loop_top": 0.188
+   },
+   "worst_margin_g": -0.878,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 5.994,
+   "min_vertical_g": -0.735,
+   "max_lateral_g": 0.134,
+   "loop_min_g": 0.799,
+   "min_speed": 15.223,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -0.994,
+    "airtime": 0.265,
+    "lateral": 0.366,
+    "loop_top": 0.299
+   },
+   "worst_margin_g": -0.994,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 6.12,
+   "min_vertical_g": -0.785,
+   "max_lateral_g": 0.137,
+   "loop_min_g": 0.921,
+   "min_speed": 15.235,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -1.12,
+    "airtime": 0.215,
+    "lateral": 0.363,
+    "loop_top": 0.421
+   },
+   "worst_margin_g": -1.12,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 6.235,
+   "min_vertical_g": -0.848,
+   "max_lateral_g": 0.14,
+   "loop_min_g": 1.032,
+   "min_speed": 15.22,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -1.235,
+    "airtime": 0.152,
+    "lateral": 0.36,
+    "loop_top": 0.532
+   },
+   "worst_margin_g": -1.235,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 6.362,
+   "min_vertical_g": -0.899,
+   "max_lateral_g": 0.142,
+   "loop_min_g": 1.153,
+   "min_speed": 15.236,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -1.362,
+    "airtime": 0.101,
+    "lateral": 0.358,
+    "loop_top": 0.653
+   },
+   "worst_margin_g": -1.362,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 6.477,
+   "min_vertical_g": -0.956,
+   "max_lateral_g": 0.145,
+   "loop_min_g": 1.164,
+   "min_speed": 15.256,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -1.477,
+    "airtime": 0.044,
+    "lateral": 0.355,
+    "loop_top": 0.664
+   },
+   "worst_margin_g": -1.477,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.5,
+   "completed": true,
+   "max_vertical_g": 6.604,
+   "min_vertical_g": -1.007,
+   "max_lateral_g": 0.148,
+   "loop_min_g": 1.172,
+   "min_speed": 15.275,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -1.604,
+    "airtime": -0.007,
+    "lateral": 0.352,
+    "loop_top": 0.672
+   },
+   "worst_margin_g": -1.604,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.043,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.112,
+   "loop_min_g": -0.512,
+   "min_speed": 8.256,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": -0.043,
+    "airtime": 0.464,
+    "lateral": 0.388,
+    "loop_top": -1.012
+   },
+   "worst_margin_g": -1.012,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.168,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.114,
+   "loop_min_g": -0.389,
+   "min_speed": 9.24,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": -0.168,
+    "airtime": 0.464,
+    "lateral": 0.386,
+    "loop_top": -0.889
+   },
+   "worst_margin_g": -0.889,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.282,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.117,
+   "loop_min_g": -0.277,
+   "min_speed": 10.052,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": -0.282,
+    "airtime": 0.464,
+    "lateral": 0.383,
+    "loop_top": -0.777
+   },
+   "worst_margin_g": -0.777,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.407,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.12,
+   "loop_min_g": -0.155,
+   "min_speed": 10.863,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": -0.407,
+    "airtime": 0.464,
+    "lateral": 0.38,
+    "loop_top": -0.655
+   },
+   "worst_margin_g": -0.655,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.522,
+   "min_vertical_g": -0.577,
+   "max_lateral_g": 0.123,
+   "loop_min_g": -0.046,
+   "min_speed": 11.549,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": -0.522,
+    "airtime": 0.423,
+    "lateral": 0.377,
+    "loop_top": -0.546
+   },
+   "worst_margin_g": -0.546,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.647,
+   "min_vertical_g": -0.629,
+   "max_lateral_g": 0.126,
+   "loop_min_g": 0.072,
+   "min_speed": 12.243,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": -0.647,
+    "airtime": 0.371,
+    "lateral": 0.374,
+    "loop_top": -0.428
+   },
+   "worst_margin_g": -0.647,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.772,
+   "min_vertical_g": -0.685,
+   "max_lateral_g": 0.129,
+   "loop_min_g": 0.19,
+   "min_speed": 12.897,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": -0.772,
+    "airtime": 0.315,
+    "lateral": 0.371,
+    "loop_top": -0.31
+   },
+   "worst_margin_g": -0.772,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 5.887,
+   "min_vertical_g": -0.715,
+   "max_lateral_g": 0.131,
+   "loop_min_g": 0.297,
+   "min_speed": 13.469,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -0.887,
+    "airtime": 0.285,
+    "lateral": 0.369,
+    "loop_top": -0.203
+   },
+   "worst_margin_g": -0.887,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.012,
+   "min_vertical_g": -0.72,
+   "max_lateral_g": 0.134,
+   "loop_min_g": 0.415,
+   "min_speed": 14.06,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -1.012,
+    "airtime": 0.28,
+    "lateral": 0.366,
+    "loop_top": -0.085
+   },
+   "worst_margin_g": -1.012,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.127,
+   "min_vertical_g": -0.727,
+   "max_lateral_g": 0.137,
+   "loop_min_g": 0.522,
+   "min_speed": 14.496,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -1.127,
+    "airtime": 0.273,
+    "lateral": 0.363,
+    "loop_top": 0.022
+   },
+   "worst_margin_g": -1.127,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.253,
+   "min_vertical_g": -0.73,
+   "max_lateral_g": 0.14,
+   "loop_min_g": 0.639,
+   "min_speed": 14.951,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -1.253,
+    "airtime": 0.27,
+    "lateral": 0.36,
+    "loop_top": 0.139
+   },
+   "worst_margin_g": -1.253,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.367,
+   "min_vertical_g": -0.74,
+   "max_lateral_g": 0.143,
+   "loop_min_g": 0.747,
+   "min_speed": 15.224,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -1.367,
+    "airtime": 0.26,
+    "lateral": 0.357,
+    "loop_top": 0.247
+   },
+   "worst_margin_g": -1.367,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.492,
+   "min_vertical_g": -0.791,
+   "max_lateral_g": 0.145,
+   "loop_min_g": 0.864,
+   "min_speed": 15.238,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -1.492,
+    "airtime": 0.209,
+    "lateral": 0.355,
+    "loop_top": 0.364
+   },
+   "worst_margin_g": -1.492,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.607,
+   "min_vertical_g": -0.853,
+   "max_lateral_g": 0.148,
+   "loop_min_g": 0.971,
+   "min_speed": 15.222,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -1.607,
+    "airtime": 0.147,
+    "lateral": 0.352,
+    "loop_top": 0.471
+   },
+   "worst_margin_g": -1.607,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.732,
+   "min_vertical_g": -0.905,
+   "max_lateral_g": 0.151,
+   "loop_min_g": 1.088,
+   "min_speed": 15.238,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -1.732,
+    "airtime": 0.095,
+    "lateral": 0.349,
+    "loop_top": 0.588
+   },
+   "worst_margin_g": -1.732,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.847,
+   "min_vertical_g": -0.962,
+   "max_lateral_g": 0.154,
+   "loop_min_g": 1.195,
+   "min_speed": 15.257,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -1.847,
+    "airtime": 0.038,
+    "lateral": 0.346,
+    "loop_top": 0.695
+   },
+   "worst_margin_g": -1.847,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.6,
+   "completed": true,
+   "max_vertical_g": 6.972,
+   "min_vertical_g": -1.013,
+   "max_lateral_g": 0.157,
+   "loop_min_g": 1.214,
+   "min_speed": 15.277,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -1.972,
+    "airtime": -0.013,
+    "lateral": 0.343,
+    "loop_top": 0.714
+   },
+   "worst_margin_g": -1.972,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 5.329,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.12,
+   "loop_min_g": -0.521,
+   "min_speed": 8.277,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": -0.329,
+    "airtime": 0.464,
+    "lateral": 0.38,
+    "loop_top": -1.021
+   },
+   "worst_margin_g": -1.021,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 5.454,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.123,
+   "loop_min_g": -0.401,
+   "min_speed": 9.26,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": -0.454,
+    "airtime": 0.464,
+    "lateral": 0.377,
+    "loop_top": -0.901
+   },
+   "worst_margin_g": -0.901,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 5.568,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.126,
+   "loop_min_g": -0.292,
+   "min_speed": 10.072,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": -0.568,
+    "airtime": 0.464,
+    "lateral": 0.374,
+    "loop_top": -0.792
+   },
+   "worst_margin_g": -0.792,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 5.693,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.129,
+   "loop_min_g": -0.173,
+   "min_speed": 10.883,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": -0.693,
+    "airtime": 0.464,
+    "lateral": 0.371,
+    "loop_top": -0.673
+   },
+   "worst_margin_g": -0.693,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 5.808,
+   "min_vertical_g": -0.583,
+   "max_lateral_g": 0.132,
+   "loop_min_g": -0.065,
+   "min_speed": 11.57,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": -0.808,
+    "airtime": 0.417,
+    "lateral": 0.368,
+    "loop_top": -0.565
+   },
+   "worst_margin_g": -0.808,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 5.933,
+   "min_vertical_g": -0.635,
+   "max_lateral_g": 0.135,
+   "loop_min_g": 0.05,
+   "min_speed": 12.264,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": -0.933,
+    "airtime": 0.365,
+    "lateral": 0.365,
+    "loop_top": -0.45
+   },
+   "worst_margin_g": -0.933,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.058,
+   "min_vertical_g": -0.692,
+   "max_lateral_g": 0.138,
+   "loop_min_g": 0.164,
+   "min_speed": 12.918,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": -1.058,
+    "airtime": 0.308,
+    "lateral": 0.362,
+    "loop_top": -0.336
+   },
+   "worst_margin_g": -1.058,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.173,
+   "min_vertical_g": -0.716,
+   "max_lateral_g": 0.141,
+   "loop_min_g": 0.269,
+   "min_speed": 13.489,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -1.173,
+    "airtime": 0.284,
+    "lateral": 0.359,
+    "loop_top": -0.231
+   },
+   "worst_margin_g": -1.173,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.298,
+   "min_vertical_g": -0.721,
+   "max_lateral_g": 0.144,
+   "loop_min_g": 0.384,
+   "min_speed": 14.086,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -1.298,
+    "airtime": 0.279,
+    "lateral": 0.356,
+    "loop_top": -0.116
+   },
+   "worst_margin_g": -1.298,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.412,
+   "min_vertical_g": -0.728,
+   "max_lateral_g": 0.147,
+   "loop_min_g": 0.489,
+   "min_speed": 14.554,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -1.412,
+    "airtime": 0.272,
+    "lateral": 0.353,
+    "loop_top": -0.011
+   },
+   "worst_margin_g": -1.412,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.537,
+   "min_vertical_g": -0.73,
+   "max_lateral_g": 0.15,
+   "loop_min_g": 0.603,
+   "min_speed": 15.007,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -1.537,
+    "airtime": 0.27,
+    "lateral": 0.35,
+    "loop_top": 0.103
+   },
+   "worst_margin_g": -1.537,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.651,
+   "min_vertical_g": -0.747,
+   "max_lateral_g": 0.153,
+   "loop_min_g": 0.708,
+   "min_speed": 15.227,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -1.651,
+    "airtime": 0.253,
+    "lateral": 0.347,
+    "loop_top": 0.208
+   },
+   "worst_margin_g": -1.651,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.776,
+   "min_vertical_g": -0.798,
+   "max_lateral_g": 0.156,
+   "loop_min_g": 0.823,
+   "min_speed": 15.24,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -1.776,
+    "airtime": 0.202,
+    "lateral": 0.344,
+    "loop_top": 0.323
+   },
+   "worst_margin_g": -1.776,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 6.891,
+   "min_vertical_g": -0.861,
+   "max_lateral_g": 0.159,
+   "loop_min_g": 0.928,
+   "min_speed": 15.224,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -1.891,
+    "airtime": 0.139,
+    "lateral": 0.341,
+    "loop_top": 0.428
+   },
+   "worst_margin_g": -1.891,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 7.016,
+   "min_vertical_g": -0.912,
+   "max_lateral_g": 0.162,
+   "loop_min_g": 1.042,
+   "min_speed": 15.241,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -2.016,
+    "airtime": 0.088,
+    "lateral": 0.338,
+    "loop_top": 0.542
+   },
+   "worst_margin_g": -2.016,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 7.131,
+   "min_vertical_g": -0.969,
+   "max_lateral_g": 0.165,
+   "loop_min_g": 1.147,
+   "min_speed": 15.26,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -2.131,
+    "airtime": 0.031,
+    "lateral": 0.335,
+    "loop_top": 0.647
+   },
+   "worst_margin_g": -2.131,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.7,
+   "completed": true,
+   "max_vertical_g": 7.255,
+   "min_vertical_g": -1.02,
+   "max_lateral_g": 0.168,
+   "loop_min_g": 1.261,
+   "min_speed": 15.28,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -2.255,
+    "airtime": -0.02,
+    "lateral": 0.332,
+    "loop_top": 0.761
+   },
+   "worst_margin_g": -2.255,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 5.534,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.13,
+   "loop_min_g": -0.524,
+   "min_speed": 8.315,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": -0.534,
+    "airtime": 0.464,
+    "lateral": 0.37,
+    "loop_top": -1.024
+   },
+   "worst_margin_g": -1.024,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 5.659,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.133,
+   "loop_min_g": -0.406,
+   "min_speed": 9.295,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": -0.659,
+    "airtime": 0.464,
+    "lateral": 0.367,
+    "loop_top": -0.906
+   },
+   "worst_margin_g": -0.906,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 5.774,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.136,
+   "loop_min_g": -0.298,
+   "min_speed": 10.105,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": -0.774,
+    "airtime": 0.464,
+    "lateral": 0.364,
+    "loop_top": -0.798
+   },
+   "worst_margin_g": -0.798,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 5.899,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.14,
+   "loop_min_g": -0.181,
+   "min_speed": 10.914,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": -0.899,
+    "airtime": 0.464,
+    "lateral": 0.36,
+    "loop_top": -0.681
+   },
+   "worst_margin_g": -0.899,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.014,
+   "min_vertical_g": -0.591,
+   "max_lateral_g": 0.143,
+   "loop_min_g": -0.075,
+   "min_speed": 11.6,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": -1.014,
+    "airtime": 0.409,
+    "lateral": 0.357,
+    "loop_top": -0.575
+   },
+   "worst_margin_g": -1.014,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.14,
+   "min_vertical_g": -0.644,
+   "max_lateral_g": 0.146,
+   "loop_min_g": 0.039,
+   "min_speed": 12.294,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": -1.14,
+    "airtime": 0.356,
+    "lateral": 0.354,
+    "loop_top": -0.461
+   },
+   "worst_margin_g": -1.14,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.266,
+   "min_vertical_g": -0.7,
+   "max_lateral_g": 0.15,
+   "loop_min_g": 0.152,
+   "min_speed": 12.947,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": -1.266,
+    "airtime": 0.3,
+    "lateral": 0.35,
+    "loop_top": -0.348
+   },
+   "worst_margin_g": -1.266,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.381,
+   "min_vertical_g": -0.717,
+   "max_lateral_g": 0.153,
+   "loop_min_g": 0.255,
+   "min_speed": 13.517,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -1.381,
+    "airtime": 0.283,
+    "lateral": 0.347,
+    "loop_top": -0.245
+   },
+   "worst_margin_g": -1.381,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.505,
+   "min_vertical_g": -0.721,
+   "max_lateral_g": 0.156,
+   "loop_min_g": 0.368,
+   "min_speed": 14.113,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -1.505,
+    "airtime": 0.279,
+    "lateral": 0.344,
+    "loop_top": -0.132
+   },
+   "worst_margin_g": -1.505,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.62,
+   "min_vertical_g": -0.728,
+   "max_lateral_g": 0.159,
+   "loop_min_g": 0.471,
+   "min_speed": 14.621,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -1.62,
+    "airtime": 0.272,
+    "lateral": 0.341,
+    "loop_top": -0.029
+   },
+   "worst_margin_g": -1.62,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.746,
+   "min_vertical_g": -0.731,
+   "max_lateral_g": 0.163,
+   "loop_min_g": 0.584,
+   "min_speed": 15.072,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -1.746,
+    "airtime": 0.269,
+    "lateral": 0.337,
+    "loop_top": 0.084
+   },
+   "worst_margin_g": -1.746,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.861,
+   "min_vertical_g": -0.756,
+   "max_lateral_g": 0.166,
+   "loop_min_g": 0.688,
+   "min_speed": 15.229,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -1.861,
+    "airtime": 0.244,
+    "lateral": 0.334,
+    "loop_top": 0.188
+   },
+   "worst_margin_g": -1.861,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 6.986,
+   "min_vertical_g": -0.807,
+   "max_lateral_g": 0.169,
+   "loop_min_g": 0.8,
+   "min_speed": 15.241,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -1.986,
+    "airtime": 0.193,
+    "lateral": 0.331,
+    "loop_top": 0.3
+   },
+   "worst_margin_g": -1.986,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 7.1,
+   "min_vertical_g": -0.869,
+   "max_lateral_g": 0.173,
+   "loop_min_g": 0.903,
+   "min_speed": 15.227,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -2.1,
+    "airtime": 0.131,
+    "lateral": 0.327,
+    "loop_top": 0.403
+   },
+   "worst_margin_g": -2.1,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 7.225,
+   "min_vertical_g": -0.921,
+   "max_lateral_g": 0.176,
+   "loop_min_g": 1.016,
+   "min_speed": 15.242,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -2.225,
+    "airtime": 0.079,
+    "lateral": 0.324,
+    "loop_top": 0.516
+   },
+   "worst_margin_g": -2.225,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 7.34,
+   "min_vertical_g": -0.978,
+   "max_lateral_g": 0.179,
+   "loop_min_g": 1.119,
+   "min_speed": 15.264,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -2.34,
+    "airtime": 0.022,
+    "lateral": 0.321,
+    "loop_top": 0.619
+   },
+   "worst_margin_g": -2.34,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.8,
+   "completed": true,
+   "max_vertical_g": 7.466,
+   "min_vertical_g": -1.029,
+   "max_lateral_g": 0.182,
+   "loop_min_g": 1.232,
+   "min_speed": 15.283,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -2.466,
+    "airtime": -0.029,
+    "lateral": 0.318,
+    "loop_top": 0.732
+   },
+   "worst_margin_g": -2.466,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 5.674,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.142,
+   "loop_min_g": -0.519,
+   "min_speed": 8.393,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": -0.674,
+    "airtime": 0.464,
+    "lateral": 0.358,
+    "loop_top": -1.019
+   },
+   "worst_margin_g": -1.019,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 5.801,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.146,
+   "loop_min_g": -0.402,
+   "min_speed": 9.365,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": -0.801,
+    "airtime": 0.464,
+    "lateral": 0.354,
+    "loop_top": -0.902
+   },
+   "worst_margin_g": -0.902,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 5.917,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.15,
+   "loop_min_g": -0.295,
+   "min_speed": 10.169,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": -0.917,
+    "airtime": 0.464,
+    "lateral": 0.35,
+    "loop_top": -0.795
+   },
+   "worst_margin_g": -0.917,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.041,
+   "min_vertical_g": -0.544,
+   "max_lateral_g": 0.153,
+   "loop_min_g": -0.179,
+   "min_speed": 10.974,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": -1.041,
+    "airtime": 0.456,
+    "lateral": 0.347,
+    "loop_top": -0.679
+   },
+   "worst_margin_g": -1.041,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.157,
+   "min_vertical_g": -0.6,
+   "max_lateral_g": 0.157,
+   "loop_min_g": -0.073,
+   "min_speed": 11.657,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": -1.157,
+    "airtime": 0.4,
+    "lateral": 0.343,
+    "loop_top": -0.573
+   },
+   "worst_margin_g": -1.157,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.285,
+   "min_vertical_g": -0.653,
+   "max_lateral_g": 0.16,
+   "loop_min_g": 0.04,
+   "min_speed": 12.348,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": -1.285,
+    "airtime": 0.347,
+    "lateral": 0.34,
+    "loop_top": -0.46
+   },
+   "worst_margin_g": -1.285,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.41,
+   "min_vertical_g": -0.708,
+   "max_lateral_g": 0.164,
+   "loop_min_g": 0.152,
+   "min_speed": 12.998,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": -1.41,
+    "airtime": 0.292,
+    "lateral": 0.336,
+    "loop_top": -0.348
+   },
+   "worst_margin_g": -1.41,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.526,
+   "min_vertical_g": -0.718,
+   "max_lateral_g": 0.168,
+   "loop_min_g": 0.255,
+   "min_speed": 13.567,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -1.526,
+    "airtime": 0.282,
+    "lateral": 0.332,
+    "loop_top": -0.245
+   },
+   "worst_margin_g": -1.526,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.653,
+   "min_vertical_g": -0.721,
+   "max_lateral_g": 0.171,
+   "loop_min_g": 0.367,
+   "min_speed": 14.161,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -1.653,
+    "airtime": 0.279,
+    "lateral": 0.329,
+    "loop_top": -0.133
+   },
+   "worst_margin_g": -1.653,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.768,
+   "min_vertical_g": -0.729,
+   "max_lateral_g": 0.175,
+   "loop_min_g": 0.469,
+   "min_speed": 14.685,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -1.768,
+    "airtime": 0.271,
+    "lateral": 0.325,
+    "loop_top": -0.031
+   },
+   "worst_margin_g": -1.768,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 6.895,
+   "min_vertical_g": -0.731,
+   "max_lateral_g": 0.179,
+   "loop_min_g": 0.581,
+   "min_speed": 15.145,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -1.895,
+    "airtime": 0.269,
+    "lateral": 0.321,
+    "loop_top": 0.081
+   },
+   "worst_margin_g": -1.895,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 7.01,
+   "min_vertical_g": -0.765,
+   "max_lateral_g": 0.182,
+   "loop_min_g": 0.684,
+   "min_speed": 15.231,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -2.01,
+    "airtime": 0.235,
+    "lateral": 0.318,
+    "loop_top": 0.184
+   },
+   "worst_margin_g": -2.01,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 7.134,
+   "min_vertical_g": -0.816,
+   "max_lateral_g": 0.186,
+   "loop_min_g": 0.796,
+   "min_speed": 15.245,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -2.134,
+    "airtime": 0.184,
+    "lateral": 0.314,
+    "loop_top": 0.296
+   },
+   "worst_margin_g": -2.134,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 7.252,
+   "min_vertical_g": -0.879,
+   "max_lateral_g": 0.189,
+   "loop_min_g": 0.898,
+   "min_speed": 15.229,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -2.252,
+    "airtime": 0.121,
+    "lateral": 0.311,
+    "loop_top": 0.398
+   },
+   "worst_margin_g": -2.252,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 7.377,
+   "min_vertical_g": -0.93,
+   "max_lateral_g": 0.193,
+   "loop_min_g": 1.01,
+   "min_speed": 15.246,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -2.377,
+    "airtime": 0.07,
+    "lateral": 0.307,
+    "loop_top": 0.51
+   },
+   "worst_margin_g": -2.377,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 7.493,
+   "min_vertical_g": -0.988,
+   "max_lateral_g": 0.197,
+   "loop_min_g": 1.112,
+   "min_speed": 15.267,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -2.493,
+    "airtime": 0.012,
+    "lateral": 0.303,
+    "loop_top": 0.612
+   },
+   "worst_margin_g": -2.493,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 0.9,
+   "completed": true,
+   "max_vertical_g": 7.619,
+   "min_vertical_g": -1.039,
+   "max_lateral_g": 0.2,
+   "loop_min_g": 1.224,
+   "min_speed": 15.285,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -2.619,
+    "airtime": -0.039,
+    "lateral": 0.3,
+    "loop_top": 0.724
+   },
+   "worst_margin_g": -2.619,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 40.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 5.757,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.157,
+   "loop_min_g": -0.512,
+   "min_speed": 8.466,
+   "top_speed": 26.673,
+   "margins_g": {
+    "peak": -0.757,
+    "airtime": 0.464,
+    "lateral": 0.343,
+    "loop_top": -1.012
+   },
+   "worst_margin_g": -1.012,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 41.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 5.883,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.161,
+   "loop_min_g": -0.395,
+   "min_speed": 9.43,
+   "top_speed": 27.028,
+   "margins_g": {
+    "peak": -0.883,
+    "airtime": 0.464,
+    "lateral": 0.339,
+    "loop_top": -0.895
+   },
+   "worst_margin_g": -0.895,
+   "passes": false,
+   "passes_hard_limits": true
+  },
+  {
+   "lift_m": 42.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.002,
+   "min_vertical_g": -0.536,
+   "max_lateral_g": 0.165,
+   "loop_min_g": -0.288,
+   "min_speed": 10.23,
+   "top_speed": 27.349,
+   "margins_g": {
+    "peak": -1.002,
+    "airtime": 0.464,
+    "lateral": 0.335,
+    "loop_top": -0.788
+   },
+   "worst_margin_g": -1.002,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 43.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.128,
+   "min_vertical_g": -0.554,
+   "max_lateral_g": 0.169,
+   "loop_min_g": -0.172,
+   "min_speed": 11.03,
+   "top_speed": 27.695,
+   "margins_g": {
+    "peak": -1.128,
+    "airtime": 0.446,
+    "lateral": 0.331,
+    "loop_top": -0.672
+   },
+   "worst_margin_g": -1.128,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 44.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.242,
+   "min_vertical_g": -0.61,
+   "max_lateral_g": 0.173,
+   "loop_min_g": -0.067,
+   "min_speed": 11.71,
+   "top_speed": 28.008,
+   "margins_g": {
+    "peak": -1.242,
+    "airtime": 0.39,
+    "lateral": 0.327,
+    "loop_top": -0.567
+   },
+   "worst_margin_g": -1.242,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 45.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.37,
+   "min_vertical_g": -0.662,
+   "max_lateral_g": 0.177,
+   "loop_min_g": 0.045,
+   "min_speed": 12.398,
+   "top_speed": 28.346,
+   "margins_g": {
+    "peak": -1.37,
+    "airtime": 0.338,
+    "lateral": 0.323,
+    "loop_top": -0.455
+   },
+   "worst_margin_g": -1.37,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 46.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.496,
+   "min_vertical_g": -0.712,
+   "max_lateral_g": 0.181,
+   "loop_min_g": 0.157,
+   "min_speed": 13.047,
+   "top_speed": 28.679,
+   "margins_g": {
+    "peak": -1.496,
+    "airtime": 0.288,
+    "lateral": 0.319,
+    "loop_top": -0.343
+   },
+   "worst_margin_g": -1.496,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 47.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.614,
+   "min_vertical_g": -0.719,
+   "max_lateral_g": 0.185,
+   "loop_min_g": 0.26,
+   "min_speed": 13.614,
+   "top_speed": 28.982,
+   "margins_g": {
+    "peak": -1.614,
+    "airtime": 0.281,
+    "lateral": 0.315,
+    "loop_top": -0.24
+   },
+   "worst_margin_g": -1.614,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 48.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.74,
+   "min_vertical_g": -0.722,
+   "max_lateral_g": 0.189,
+   "loop_min_g": 0.372,
+   "min_speed": 14.206,
+   "top_speed": 29.308,
+   "margins_g": {
+    "peak": -1.74,
+    "airtime": 0.278,
+    "lateral": 0.311,
+    "loop_top": -0.128
+   },
+   "worst_margin_g": -1.74,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 49.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.859,
+   "min_vertical_g": -0.729,
+   "max_lateral_g": 0.193,
+   "loop_min_g": 0.474,
+   "min_speed": 14.728,
+   "top_speed": 29.604,
+   "margins_g": {
+    "peak": -1.859,
+    "airtime": 0.271,
+    "lateral": 0.307,
+    "loop_top": -0.026
+   },
+   "worst_margin_g": -1.859,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 50.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 6.984,
+   "min_vertical_g": -0.731,
+   "max_lateral_g": 0.197,
+   "loop_min_g": 0.586,
+   "min_speed": 15.186,
+   "top_speed": 29.923,
+   "margins_g": {
+    "peak": -1.984,
+    "airtime": 0.269,
+    "lateral": 0.303,
+    "loop_top": 0.086
+   },
+   "worst_margin_g": -1.984,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 51.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 7.103,
+   "min_vertical_g": -0.775,
+   "max_lateral_g": 0.201,
+   "loop_min_g": 0.688,
+   "min_speed": 15.233,
+   "top_speed": 30.213,
+   "margins_g": {
+    "peak": -2.103,
+    "airtime": 0.225,
+    "lateral": 0.299,
+    "loop_top": 0.188
+   },
+   "worst_margin_g": -2.103,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 52.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 7.225,
+   "min_vertical_g": -0.826,
+   "max_lateral_g": 0.205,
+   "loop_min_g": 0.8,
+   "min_speed": 15.247,
+   "top_speed": 30.525,
+   "margins_g": {
+    "peak": -2.225,
+    "airtime": 0.174,
+    "lateral": 0.295,
+    "loop_top": 0.3
+   },
+   "worst_margin_g": -2.225,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 53.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 7.347,
+   "min_vertical_g": -0.889,
+   "max_lateral_g": 0.209,
+   "loop_min_g": 0.902,
+   "min_speed": 15.233,
+   "top_speed": 30.809,
+   "margins_g": {
+    "peak": -2.347,
+    "airtime": 0.111,
+    "lateral": 0.291,
+    "loop_top": 0.402
+   },
+   "worst_margin_g": -2.347,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 54.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 7.468,
+   "min_vertical_g": -0.94,
+   "max_lateral_g": 0.213,
+   "loop_min_g": 1.014,
+   "min_speed": 15.249,
+   "top_speed": 31.116,
+   "margins_g": {
+    "peak": -2.468,
+    "airtime": 0.06,
+    "lateral": 0.287,
+    "loop_top": 0.514
+   },
+   "worst_margin_g": -2.468,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 55.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 7.59,
+   "min_vertical_g": -0.998,
+   "max_lateral_g": 0.217,
+   "loop_min_g": 1.116,
+   "min_speed": 15.271,
+   "top_speed": 31.394,
+   "margins_g": {
+    "peak": -2.59,
+    "airtime": 0.002,
+    "lateral": 0.283,
+    "loop_top": 0.616
+   },
+   "worst_margin_g": -2.59,
+   "passes": false,
+   "passes_hard_limits": false
+  },
+  {
+   "lift_m": 56.0,
+   "loop_shape": 1.0,
+   "completed": true,
+   "max_vertical_g": 7.712,
+   "min_vertical_g": -1.049,
+   "max_lateral_g": 0.221,
+   "loop_min_g": 1.228,
+   "min_speed": 15.29,
+   "top_speed": 31.695,
+   "margins_g": {
+    "peak": -2.712,
+    "airtime": -0.049,
+    "lateral": 0.279,
+    "loop_top": 0.728
+   },
+   "worst_margin_g": -2.712,
+   "passes": false,
+   "passes_hard_limits": false
+  }
+ ]
+}
